@@ -32,7 +32,7 @@ Provisioning a complete AWS networking infrastructure using Terraform, including
 - Security Group
 - Amazon EC2
 
-🔗 https://github.com/Gabriel-Cardenette/aws-terraform-vpc-lab
+🔗 https://github.com/Gabriel-Paes-Cardenette/aws-terraform-vpc-lab
 
 ---
 
@@ -47,7 +47,7 @@ Technologies:
 - AWS IAM
 - AWS CLI
 
-🔗 https://github.com/Gabriel-Cardenette/aws-terraform-s3-lab
+🔗 https://github.com/Gabriel-Paes-Cardenette/aws-terraform-s3-lab
 
 ---
 
@@ -62,7 +62,7 @@ Technologies:
 - AWS IAM
 - Security Groups
 
-🔗 https://github.com/Gabriel-Cardenette/aws-terraform-ec2-lab
+🔗 https://github.com/Gabriel-Paes-Cardenette/aws-terraform-ec2-lab
 
 ---
 
@@ -77,7 +77,7 @@ Features:
 - Docker Hub Push
 - Continuous Integration
 
-🔗 https://github.com/Gabriel-Cardenette/github-actions-ci-cd-pipeline
+🔗 https://github.com/Gabriel-Paes-Cardenette/github-actions-ci-cd-pipeline
 
 ---
 
@@ -155,11 +155,11 @@ gabriel.cardenette00@gmail.com
 
 ## 🚀 Completed Projects
 
-- ✅ [GitHub Actions CI/CD Pipeline](https://github.com/Gabriel-Cardenette/github-actions-ci-cd-pipeline)
-- ✅ [AWS Terraform EC2 Lab](https://github.com/Gabriel-Cardenette/aws-terraform-ec2-lab)
-- ✅ [AWS Terraform S3 Lab](https://github.com/Gabriel-Cardenette/aws-terraform-s3-lab)
-- ✅ [AWS Terraform VPC Lab](https://github.com/Gabriel-Cardenette/aws-terraform-vpc-lab)
-- ✅ [AWS Terraform ALB Lab](https://github.com/Gabriel-Cardenette/aws-terraform-alb-lab)
+- ✅ [GitHub Actions CI/CD Pipeline](https://github.com/Gabriel-Paes-Cardenette/github-actions-ci-cd-pipeline)
+- ✅ [AWS Terraform EC2 Lab](https://github.com/Gabriel-Paes-Cardenette/aws-terraform-ec2-lab)
+- ✅ [AWS Terraform S3 Lab](https://github.com/Gabriel-Paes-Cardenette/aws-terraform-s3-lab)
+- ✅ [AWS Terraform VPC Lab](https://github.com/Gabriel-Paes-Cardenette/aws-terraform-vpc-lab)
+- ✅ [AWS Terraform ALB Lab](https://github.com/Gabriel-Paes-Cardenette/aws-terraform-alb-lab)
 
 ---
 
